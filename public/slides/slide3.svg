@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="mistSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f5f4" />
+      <stop offset="55%" stop-color="#dde4e1" />
+      <stop offset="100%" stop-color="#c6d1cd" />
+    </linearGradient>
+    <linearGradient id="mistWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bcc8c4" />
+      <stop offset="100%" stop-color="#93a59f" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="450" fill="url(#mistSky)" />
+  <rect y="450" width="1280" height="270" fill="url(#mistWater)" />
+  <ellipse cx="640" cy="390" rx="180" ry="42" fill="#f7f8f6" opacity="0.55" />
+  <path d="M0 450 L180 390 L380 432 L610 365 L850 425 L1080 380 L1280 435 L1280 450 Z" fill="#82948e" opacity="0.65" />
+  <path d="M0 450 L1280 450 L1280 454 L0 454 Z" fill="#f5f6f4" opacity="0.65" />
+  <ellipse cx="640" cy="525" rx="220" ry="6" fill="#eef2f0" opacity="0.45" />
+  <ellipse cx="640" cy="560" rx="140" ry="4" fill="#eef2f0" opacity="0.35" />
+  <ellipse cx="640" cy="595" rx="85" ry="3" fill="#eef2f0" opacity="0.28" />
+</svg>
